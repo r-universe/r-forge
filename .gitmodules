@@ -474,10 +474,6 @@
 	path = stops
 	url = https://github.com/r-forge/stops
 	subdir = pkg/stops
-[submodule "surveillance"]
-	path = surveillance
-	url = https://github.com/r-forge/surveillance
-	subdir = pkg
 [submodule "survey"]
 	path = survey
 	url = https://github.com/r-forge/r-survey
