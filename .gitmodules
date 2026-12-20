@@ -182,10 +182,6 @@
 	path = Sleuth3
 	url = https://github.com/r-forge/sleuth2
 	subdir = pkg/Sleuth3
-[submodule "SpatialExtremes"]
-	path = SpatialExtremes
-	url = https://github.com/r-forge/spatialextremes
-	subdir = pkg
 [submodule "TailRank"]
 	path = TailRank
 	url = https://github.com/r-forge/oompa
