@@ -162,10 +162,6 @@
 	path = RobLox
 	url = https://github.com/r-forge/robast
 	subdir = pkg/RobLox
-[submodule "Rsymphony"]
-	path = Rsymphony
-	url = https://github.com/r-forge/rsymphony
-	subdir = pkg
 [submodule "Rwave"]
 	path = Rwave
 	url = https://github.com/r-forge/rwave
